@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  command = "echo 'No build step required for static site'"
+
+[dev]
+  command = "python -m http.server 5000"
+  targetPort = 5000
+  publish = "."

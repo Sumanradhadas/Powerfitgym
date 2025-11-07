@@ -1,0 +1,105 @@
+complete portfolio project concept for WebGlow — a static, stylish, multi-page fitness website named PowerFit Gym.
+
+🏋️‍♂️ Project Title:
+
+PowerFit Gym
+
+🧭 Category:
+
+Fitness / Health & Wellness
+
+🌐 Website Type:
+
+Static Multi-Page Website
+
+✨ Overview:
+
+PowerFit Gym is a modern, energetic fitness website built for gyms, fitness centers, and trainers.
+It features a bold design, showcasing classes, trainers, and membership plans, with smooth animations and a motivational vibe — perfect for your WebGlow portfolio to demonstrate style and structure.
+
+🧩 Pages & Structure
+1. Home Page
+
+Hero banner with strong headline: “Train Hard. Stay Strong. Be PowerFit.”
+
+CTA buttons: Join Now & View Classes.
+
+Highlights section for “Our Facilities”, “Expert Trainers”, “Flexible Plans”.
+
+Quick intro video or image slider of workouts.
+
+2. About Us
+
+Gym’s mission and journey.
+
+“What Makes Us Different” – stats and achievements.
+
+Team section: key trainers and fitness coaches.
+
+Gallery strip of the gym interior and members in action.
+
+3. Classes
+
+Grid layout showing different class categories:
+
+Strength Training
+
+Cardio
+
+Yoga & Flexibility
+
+CrossFit
+
+Zumba
+
+Each card: class image, trainer name, and schedule info.
+
+4. Membership Plans
+
+Stylish pricing table with three tiers:
+
+Basic Plan: Access to gym + locker room
+
+Pro Plan: All classes + diet consultation
+
+Elite Plan: 1-on-1 trainer + nutrition + full facility access
+
+Highlight the most popular plan with a glow effect.
+
+5. Contact Page
+
+Contact form (Name, Email, Message).
+
+Gym address with Google Map embed.
+
+Quick links for social pages and WhatsApp contact.
+
+🎨 Design Style
+
+Theme: Dark mode with glowing red & orange neon highlights (energetic look).
+
+Font: “Poppins” bold headers, “Inter” for body.
+
+Buttons: Rounded with hover glow.
+
+Animations: Scroll fade-ins, hover enlargements on images.
+
+⚙️ Tech Stack
+
+HTML5, CSS3, Vanilla JS
+
+AOS for animation on scroll.
+
+Formspree / Netlify Forms for the contact form.
+
+Responsive on all screens (desktop, tablet, mobile).
+
+💡 Highlight Features
+
+Animated counters for gym stats (Members, Trainers, Classes).
+
+Dynamic schedule section using JS tabs.
+
+Eye-catching pricing layout with highlight effect.
+
+Smooth scroll and sticky navbar.
